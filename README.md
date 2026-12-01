@@ -1,16 +1,24 @@
-## Hi there 👋
+# Santhosh Poturaju
 
-<!--
-**santhoshkpoturaju/santhoshkpoturaju** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform & Infrastructure Engineer — AI platforms, Kubernetes, and Cyber Analytics.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages & Frameworks**
+Python · FastAPI · Django · PyTorch · Shell
+
+**Platform & Infrastructure**
+Kubernetes (RKE) · GPU Clusters · Argo CD / GitOps · Docker
+
+**Data & Observability**
+Elasticsearch · SIEM / Cyber Analytics · SLOs & Monitoring
+
+**Security & Automation**
+HashiCorp Vault · TLS & Secrets Lifecycle · Ansible · CI/CD · Infrastructure as Code
+
+**AI / ML Platforms**
+Agentic AI · RAG · MCP Servers · Vector Databases
+
+---
+
+Currently building in public and contributing to open source in the Kubernetes / GitOps ecosystem.
